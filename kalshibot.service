@@ -1,0 +1,47 @@
+[Unit]
+Description=KalshiBot v2 (Trading-bot)
+Documentation=https://github.com/youruser/kalshibot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+
+# OS user that owns the bot directory
+User=ubuntu
+
+# Absolute path to your new bot directory
+WorkingDirectory=/home/ubuntu/Trading-bot
+
+# ── ExecStart: NEW bot in /home/ubuntu/Trading-bot ───────────────────────
+# Paper mode (safe for testing; commented out now)
+# ExecStart=/home/ubuntu/Trading-bot/venv/bin/python /home/ubuntu/Trading-bot/bot.py
+
+# Live mode (real money)
+ExecStart=/home/ubuntu/Trading-bot/venv/bin/python /home/ubuntu/Trading-bot/bot.py
+
+# ── Restart policy ───────────────────────────────────────────────────────
+Restart=on-failure
+RestartSec=15s
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+# ── Environment ──────────────────────────────────────────────────────────
+# .env in WorkingDirectory is loaded by python-dotenv.
+# If you ever need to override:
+# Environment="PAPER_TRADING=false"
+# Environment="KALSHI_ENV=prod"
+
+# ── Resource limits ──────────────────────────────────────────────────────
+MemoryMax=512M
+
+# ── Logging ──────────────────────────────────────────────────────────────
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=kalshibot
+
+# ── Shutdown timeout ─────────────────────────────────────────────────────
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target

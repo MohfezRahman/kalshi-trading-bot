@@ -1,0 +1,9 @@
+{
+  "updated_utc": "2026-03-25T19:54:57.636126+00:00",
+  "CONVICTION_THRESHOLD": 0.6,
+  "MIN_EDGE": 0.04,
+  "MIN_EDGE_TIER01": 0.04,
+  "MIN_DISTANCE_TO_STRIKE_PCT": 0.005,
+  "RTI_BYPASS_CONVICTION_TIER01": 0.82,
+  "loss_mitigation": "2 consecutive losses \u2192 1 hour Cool Down"
+}

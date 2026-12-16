@@ -1,0 +1,48 @@
+# Secrets & local configs — NEVER commit these
+.env
+.env.*
+!.env.example
+!.env.template
+deploy.local.env
+*migration.local.env
+.migration_backups/
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+*credential*
+
+# Database, runtime state & logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.log.*
+bot.lock
+last_seen.txt
+milestones.json
+data/daily_ai_spend.json
+data/pnl_state.json
+data/pnl_track_book.csv
+data/bot_status.json
+data/safety_status_cache.json
+data/kalshi_position_lots.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# IDE, OS & local assistant settings
+.DS_Store
+.vscode/
+.idea/
+.claude/
+*.swp

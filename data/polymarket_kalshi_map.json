@@ -1,0 +1,32 @@
+{
+  "KXBTCMAXMON-BTC-26MAR31-8000000": {
+    "poly_slug": "bitcoin-above-80k-on-march-31",
+    "requested_poly_slug": "bitcoin-above-80000-march-31",
+    "type": "binary"
+  },
+  "KXBTCMAXMON-BTC-26MAR31-7750000": {
+    "poly_slug": "bitcoin-above-78k-on-march-31",
+    "requested_poly_slug": "bitcoin-above-77500-march-31",
+    "type": "binary"
+  },
+  "KXETHMAXMON-ETH-26MAR31-250000": {
+    "poly_slug": "ethereum-above-2500-on-march-31",
+    "requested_poly_slug": "ethereum-above-2500-march-31",
+    "type": "binary"
+  },
+  "KXSOLMAXMON-SOL-26MAR31-10000": {
+    "poly_slug": "solana-above-90-on-march-31",
+    "requested_poly_slug": "solana-above-100-march-31",
+    "type": "binary"
+  },
+  "KXDOGEMAXMON-DOGE-26MAR31-011": {
+    "poly_slug": "dogecoin-above-0pt17-on-march-21",
+    "requested_poly_slug": "dogecoin-above-011-march-31",
+    "type": "binary"
+  },
+  "KXXRPMAXMON-XRP-26MAR31-160": {
+    "poly_slug": "xrp-above-1pt6-on-march-31",
+    "requested_poly_slug": "xrp-above-160-march-31",
+    "type": "binary"
+  }
+}

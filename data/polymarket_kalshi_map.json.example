@@ -1,0 +1,9 @@
+{
+  "_comment": "The repo may ship data/polymarket_kalshi_map.json — same schema. slug / gamma_market_id: no public-search fallback for that ticker.",
+  "KXBTCD-EXAMPLE-T95000": {
+    "slug": "bitcoin-above-95k-on-mar-27"
+  },
+  "KXETHD-EXAMPLE-T3200": {
+    "gamma_market_id": "1640436"
+  }
+}

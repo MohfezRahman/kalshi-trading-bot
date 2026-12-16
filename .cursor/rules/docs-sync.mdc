@@ -1,0 +1,34 @@
+---
+description: Keep README, CHANGELOG, and runbooks aligned with code and config changes
+alwaysApply: true
+---
+
+# Documentation sync (KalshiBot)
+
+Whenever you change **behavior**, **config**, **deployment**, **safety/recovery paths**, or **public CLI/API surface**, update docs in the same change (same PR/session).
+
+## Always check
+
+| If you change… | Update at least… |
+|----------------|------------------|
+| `config.py` defaults, env vars, `VERSION` | `README.md` (Key Parameters / notes), `.env.example` if present, `CHANGELOG.md` |
+| `bot.py` trading, RiskGuard, panic, PM2 exit, stall/WS recovery | `README.md` (Safety), `RUNBOOK.md`, `CHANGELOG.md` |
+| Deploy scripts, `ecosystem.config.js`, PM2 | `DEPLOYMENT_GUIDE.md`, `DEPLOYMENT_CHECKLIST.md`, `CHANGELOG.md` |
+| Tests (count or major suites) | `README.md` test section (or “collect-only” wording) |
+| Design/safety intent | `DESIGN_GOALS.md` only when principles or goals change |
+
+## Changelog
+
+- Add a bullet under the current **`config.VERSION`** section in `CHANGELOG.md`, or create that section if missing.
+- One line is enough for small fixes; link new flags or env names.
+
+## Version source of truth
+
+- **Runtime version** = `config.VERSION` / `config.__version__`. Do not claim a different release in user-facing docs without updating `config.py` (when it’s a real release bump).
+
+## Skip doc updates only when
+
+- Pure refactor with no observable behavior, **or**
+- User explicitly asks for code-only / no-docs.
+
+If unsure, add a short CHANGELOG note anyway.
